@@ -1,0 +1,56 @@
+{
+  "code": "en",
+  "languageName": "English",
+  "categories": {
+    "food": {
+      "label": "الطعام والمطاعم",
+      "phrases": {
+        "vegetarian": "أنا نباتي.",
+        "less_spicy": "من فضلك اجعله أقل حرارة.",
+        "drinking_water": "هل لديكم ماء للشرب؟",
+        "see_menu": "هل يمكنني رؤية القائمة؟",
+        "takeaway_pack": "من فضلك غلف هذا للخارج."
+      }
+    },
+    "directions": {
+      "label": "الاتجاهات",
+      "phrases": {
+        "bus_station": "أين محطة الحافلات؟",
+        "hotel_distance": "كم يبعد الفندق؟",
+        "show_map": "هل يمكنك أن تريني على الخريطة؟",
+        "way_to_beach": "ما هو الطريق إلى الشاطئ؟",
+        "is_safe_night": "هل من الآمن المشي هنا في الليل؟"
+      }
+    },
+    "transport": {
+      "label": "سيارات الأجرة والنقل",
+      "phrases": {
+        "turn_on_meter": "من فضلك شغل العداد.",
+        "cost": "كم ستكلف الرحلة؟",
+        "take_to_address": "خذني إلى هذا العنوان.",
+        "drop_near_station": "هل يمكنك إنزالي بالقرب من المحطة؟",
+        "pay_by_cash": "سأدفع نقدًا."
+      }
+    },
+    "hotel": {
+      "label": "الفندق",
+      "phrases": {
+        "reservation": "لدي حجز.",
+        "wifi": "هل لديكم واي فاي؟",
+        "checkout_time": "ما هو وقت المغادرة؟",
+        "breakfast_included": "هل الإفطار مشمول؟",
+        "extra_towel": "هل يمكنني الحصول على منشفة إضافية؟"
+      }
+    },
+    "emergency": {
+      "label": "الطوارئ",
+      "phrases": {
+        "need_help": "أحتاج إلى مساعدة.",
+        "call_police": "الرجاء الاتصال بالشرطة.",
+        "call_ambulance": "اتصل بسيارة إسعاف.",
+        "lost_bag": "لقد فقدت حقيبتي.",
+        "not_feeling_well": "لا أشعر بأنني بخير."
+      }
+    }
+  }
+}

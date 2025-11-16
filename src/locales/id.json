@@ -1,0 +1,56 @@
+{
+  "code": "en",
+  "languageName": "English",
+  "categories": {
+    "food": {
+      "label": "Makanan & Restoran",
+      "phrases": {
+        "vegetarian": "Saya vegetarian.",
+        "less_spicy": "Tolong buat kurang pedas.",
+        "drinking_water": "Apakah ada air minum?",
+        "see_menu": "Boleh saya lihat menunya?",
+        "takeaway_pack": "Tolong bungkus ini untuk dibawa pulang."
+      }
+    },
+    "directions": {
+      "label": "Petunjuk Arah",
+      "phrases": {
+        "bus_station": "Di mana terminal bus?",
+        "hotel_distance": "Berapa jauh hotelnya?",
+        "show_map": "Bisakah Anda tunjukkan di peta?",
+        "way_to_beach": "Ke arah mana pantainya?",
+        "is_safe_night": "Apakah aman berjalan di sini pada malam hari?"
+      }
+    },
+    "transport": {
+      "label": "Taksi & Transportasi",
+      "phrases": {
+        "turn_on_meter": "Tolong nyalakan argometer.",
+        "cost": "Berapa biayanya?",
+        "take_to_address": "Antar saya ke alamat ini.",
+        "drop_near_station": "Bisakah Anda menurunkan saya di dekat stasiun?",
+        "pay_by_cash": "Saya akan bayar tunai."
+      }
+    },
+    "hotel": {
+      "label": "Hotel",
+      "phrases": {
+        "reservation": "Saya sudah reservasi.",
+        "wifi": "Apakah ada Wi-Fi?",
+        "checkout_time": "Jam berapa waktu checkout?",
+        "breakfast_included": "Apakah sarapan termasuk?",
+        "extra_towel": "Bisakah saya mendapatkan handuk tambahan?"
+      }
+    },
+    "emergency": {
+      "label": "Darurat",
+      "phrases": {
+        "need_help": "Saya butuh bantuan.",
+        "call_police": "Tolong hubungi polisi.",
+        "call_ambulance": "Panggil ambulans.",
+        "lost_bag": "Saya kehilangan tas saya.",
+        "not_feeling_well": "Saya merasa tidak enak badan."
+      }
+    }
+  }
+}

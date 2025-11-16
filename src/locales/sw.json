@@ -1,0 +1,56 @@
+{
+  "code": "en",
+  "languageName": "English",
+  "categories": {
+    "food": {
+      "label": "Chakula na Mgahawa",
+      "phrases": {
+        "vegetarian": "Mimi ni mla mboga.",
+        "less_spicy": "Tafadhali punguza pilipili.",
+        "drinking_water": "Je, mna maji ya kunywa?",
+        "see_menu": "Naweza kuona menyu?",
+        "takeaway_pack": "Tafadhali fungia hii nichukue."
+      }
+    },
+    "directions": {
+      "label": "Maelekezo",
+      "phrases": {
+        "bus_station": "Kituo cha mabasi kiko wapi?",
+        "hotel_distance": "Hoteli iko mbali kiasi gani?",
+        "show_map": "Unaweza kunionyesha kwenye ramani?",
+        "way_to_beach": "Njia ipi inaelekea pwani?",
+        "is_safe_night": "Je, ni salama kutembea hapa usiku?"
+      }
+    },
+    "transport": {
+      "label": "Teksi na Usafiri",
+      "phrases": {
+        "turn_on_meter": "Tafadhali washa mita.",
+        "cost": "Itagharimu kiasi gani?",
+        "take_to_address": "Nipeke kwenye anwani hii.",
+        "drop_near_station": "Unaweza kuniacha karibu na kituo?",
+        "pay_by_cash": "Nitalipa kwa pesa taslimu."
+      }
+    },
+    "hotel": {
+      "label": "Hoteli",
+      "phrases": {
+        "reservation": "Nina uhifadhi.",
+        "wifi": "Je, mna Wi-Fi?",
+        "checkout_time": "Muda wa kuondoka ni saa ngapi?",
+        "breakfast_included": "Je, kifungua kinywa kimejumuishwa?",
+        "extra_towel": "Naweza kupata taulo nyingine?"
+      }
+    },
+    "emergency": {
+      "label": "Dharura",
+      "phrases": {
+        "need_help": "Nahitaji msaada.",
+        "call_police": "Tafadhali pigia polisi.",
+        "call_ambulance": "Pigia gari la wagonjwa.",
+        "lost_bag": "Nimepoteza mkoba wangu.",
+        "not_feeling_well": "Sijisikii vizuri."
+      }
+    }
+  }
+}

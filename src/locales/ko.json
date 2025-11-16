@@ -1,0 +1,56 @@
+{
+  "code": "en",
+  "languageName": "English",
+  "categories": {
+    "food": {
+      "label": "음식 & 레스토랑",
+      "phrases": {
+        "vegetarian": "저는 채식주의자입니다.",
+        "less_spicy": "덜 맵게 해주세요.",
+        "drinking_water": "마실 물이 있나요?",
+        "see_menu": "메뉴를 볼 수 있을까요?",
+        "takeaway_pack": "이것을 포장해 주세요."
+      }
+    },
+    "directions": {
+      "label": "길 안내",
+      "phrases": {
+        "bus_station": "버스 정류장이 어디에 있나요?",
+        "hotel_distance": "호텔까지 얼마나 멀까요?",
+        "show_map": "지도에서 보여주실 수 있나요?",
+        "way_to_beach": "해변으로 가는 길이 어디인가요?",
+        "is_safe_night": "밤에 여기를 걷는 것이 안전한가요?"
+      }
+    },
+    "transport": {
+      "label": "택시 & 교통",
+      "phrases": {
+        "turn_on_meter": "미터기를 켜주세요.",
+        "cost": "얼마나 비용이 들까요?",
+        "take_to_address": "이 주소로 데려다 주세요.",
+        "drop_near_station": "역 근처에 내려주실 수 있나요?",
+        "pay_by_cash": "현금으로 지불하겠습니다."
+      }
+    },
+    "hotel": {
+      "label": "호텔",
+      "phrases": {
+        "reservation": "예약이 되어 있습니다.",
+        "wifi": "와이파이가 있나요?",
+        "checkout_time": "체크아웃 시간이 언제인가요?",
+        "breakfast_included": "아침 식사가 포함되어 있나요?",
+        "extra_towel": "수건을 하나 더 받을 수 있을까요?"
+      }
+    },
+    "emergency": {
+      "label": "긴급 상황",
+      "phrases": {
+        "need_help": "도움이 필요합니다.",
+        "call_police": "경찰을 불러주세요.",
+        "call_ambulance": "구급차를 불러주세요.",
+        "lost_bag": "가방을 잃어버렸습니다.",
+        "not_feeling_well": "몸이 좋지 않습니다."
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+version: 1
+checksums:
+  adf752ba71f647460d52d6b861e6d562:
+    code: cdbbce7452d5b27f1b4ad1eec67ea0fb
+    languageName: e1eeeb379f86a015d6e581fcbc4af7f3
+    categories/food/label: c76598da7011aec71fb771c202399584
+    categories/food/phrases/vegetarian: 5e090acf2613b08db435d81b1b596645
+    categories/food/phrases/less_spicy: f2146a2831aa4d6f6bbb409af77923b4
+    categories/food/phrases/drinking_water: 460bb013e1a15311727889d125107579
+    categories/food/phrases/see_menu: e27d5529624e9df7c3997c44c15741d2
+    categories/food/phrases/takeaway_pack: 56ca645c9a0397120d4d705f2173c996
+    categories/directions/label: d5d21cf9207543c7ad1958ebb1fa63c5
+    categories/directions/phrases/bus_station: 3f6629764d8029ad283a492190b5edda
+    categories/directions/phrases/hotel_distance: b132790bacf181860c84316741136742
+    categories/directions/phrases/show_map: 9e90f0c4bfaed5c8b530f84152965e29
+    categories/directions/phrases/way_to_beach: 9a99d1a03d6be50723a88962deca43f0
+    categories/directions/phrases/is_safe_night: 069735c67fda1ef412a5086e81386b6f
+    categories/transport/label: bec622bda5cd0183996fa7f2290aa961
+    categories/transport/phrases/turn_on_meter: 8c0d55c984c7949ae06b3f0f0cb5778e
+    categories/transport/phrases/cost: b778b45af757e17753103e75fdb6da89
+    categories/transport/phrases/take_to_address: a8d484a4da6d5d100a5e9cd637ab0731
+    categories/transport/phrases/drop_near_station: 003e832863b34b3253fd78fea4388fdd
+    categories/transport/phrases/pay_by_cash: 66ed63e732da8bcc8e1c12692653adab
+    categories/hotel/label: 6faf3111913afe68c635dbf54199d596
+    categories/hotel/phrases/reservation: d8d43a3cb1e92ca4a4a54542a854e761
+    categories/hotel/phrases/wifi: 469193509a282ca9723479374c9bff0c
+    categories/hotel/phrases/checkout_time: 0a5e0dbb08d15991d0d8a50a4fc887e8
+    categories/hotel/phrases/breakfast_included: 95b8f6650223d8e02cbb477a26c84f84
+    categories/hotel/phrases/extra_towel: 60c68bb845d3d702614c462eeaf1c3c1
+    categories/emergency/label: ea9e710ec926e608fc2ce2341f8ce615
+    categories/emergency/phrases/need_help: fa5eb9a5ee1ff6fe5e54fb60afac0f4c
+    categories/emergency/phrases/call_police: 7698a1a74d09847aba7a6b8f0bc8c056
+    categories/emergency/phrases/call_ambulance: 307cbf39f1b5fd2cae28ec366d7d24a8
+    categories/emergency/phrases/lost_bag: 7d35c957a6a22562b5605ff9de7ea1be
+    categories/emergency/phrases/not_feeling_well: 4e8288c98f8c5a0b317cda21cde82484

@@ -1,0 +1,34 @@
+{
+  "version": 0,
+  "locale": {
+    "source": "en",
+    "targets": [
+      "hi",
+      "ta",
+      "ml",
+      "te",
+      "kn",
+      "bn",
+      "es",
+      "fr",
+      "de",
+      "it",
+      "pt",
+      "ar",
+      "ru",
+      "zh",
+      "ja",
+      "ko",
+      "sw",
+      "id"
+    ]
+  },
+  "buckets": {
+    "json": {
+      "include": [
+        "src/locales/[locale].json"
+      ]
+    }
+  },
+  "$schema": "https://lingo.dev/schema/i18n.json"
+}

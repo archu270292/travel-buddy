@@ -1,0 +1,56 @@
+{
+  "code": "en",
+  "languageName": "英语",
+  "categories": {
+    "food": {
+      "label": "餐饮",
+      "phrases": {
+        "vegetarian": "我是素食者。",
+        "less_spicy": "请少放辣。",
+        "drinking_water": "有饮用水吗？",
+        "see_menu": "我可以看一下菜单吗？",
+        "takeaway_pack": "请把这个打包带走。"
+      }
+    },
+    "directions": {
+      "label": "方向",
+      "phrases": {
+        "bus_station": "公交车站在哪里？",
+        "hotel_distance": "酒店有多远？",
+        "show_map": "你能在地图上给我指一下吗？",
+        "way_to_beach": "去海滩怎么走？",
+        "is_safe_night": "晚上在这里走安全吗？"
+      }
+    },
+    "transport": {
+      "label": "出租车与交通",
+      "phrases": {
+        "turn_on_meter": "请打开计价器。",
+        "cost": "需要多少钱？",
+        "take_to_address": "请带我去这个地址。",
+        "drop_near_station": "你能在车站附近让我下车吗？",
+        "pay_by_cash": "我会用现金支付。"
+      }
+    },
+    "hotel": {
+      "label": "酒店",
+      "phrases": {
+        "reservation": "我有预订。",
+        "wifi": "有 Wi-Fi 吗？",
+        "checkout_time": "退房时间是几点？",
+        "breakfast_included": "包含早餐吗？",
+        "extra_towel": "我可以要一条额外的毛巾吗？"
+      }
+    },
+    "emergency": {
+      "label": "紧急情况",
+      "phrases": {
+        "need_help": "我需要帮助。",
+        "call_police": "请报警。",
+        "call_ambulance": "叫救护车。",
+        "lost_bag": "我丢了包。",
+        "not_feeling_well": "我感觉不舒服。"
+      }
+    }
+  }
+}

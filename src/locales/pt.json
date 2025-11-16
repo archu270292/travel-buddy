@@ -1,0 +1,56 @@
+{
+  "code": "en",
+  "languageName": "English",
+  "categories": {
+    "food": {
+      "label": "Comida & Restaurante",
+      "phrases": {
+        "vegetarian": "Eu sou vegetariano.",
+        "less_spicy": "Por favor, faça menos picante.",
+        "drinking_water": "Você tem água potável?",
+        "see_menu": "Posso ver o cardápio?",
+        "takeaway_pack": "Por favor, embale isto para viagem."
+      }
+    },
+    "directions": {
+      "label": "Direções",
+      "phrases": {
+        "bus_station": "Onde fica a estação de ônibus?",
+        "hotel_distance": "Quão longe é o hotel?",
+        "show_map": "Pode me mostrar no mapa?",
+        "way_to_beach": "Qual o caminho para a praia?",
+        "is_safe_night": "É seguro caminhar aqui à noite?"
+      }
+    },
+    "transport": {
+      "label": "Táxi & Transporte",
+      "phrases": {
+        "turn_on_meter": "Por favor, ligue o taxímetro.",
+        "cost": "Quanto vai custar?",
+        "take_to_address": "Leve-me para este endereço.",
+        "drop_near_station": "Pode me deixar perto da estação?",
+        "pay_by_cash": "Vou pagar em dinheiro."
+      }
+    },
+    "hotel": {
+      "label": "Hotel",
+      "phrases": {
+        "reservation": "Eu tenho uma reserva.",
+        "wifi": "Vocês têm Wi-Fi?",
+        "checkout_time": "Qual é o horário de checkout?",
+        "breakfast_included": "O café da manhã está incluído?",
+        "extra_towel": "Posso ter uma toalha extra?"
+      }
+    },
+    "emergency": {
+      "label": "Emergência",
+      "phrases": {
+        "need_help": "Preciso de ajuda.",
+        "call_police": "Por favor, chame a polícia.",
+        "call_ambulance": "Chame uma ambulância.",
+        "lost_bag": "Perdi minha bolsa.",
+        "not_feeling_well": "Não estou me sentindo bem."
+      }
+    }
+  }
+}

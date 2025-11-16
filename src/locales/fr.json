@@ -1,0 +1,56 @@
+{
+  "code": "en",
+  "languageName": "English",
+  "categories": {
+    "food": {
+      "label": "Alimentation & Restaurant",
+      "phrases": {
+        "vegetarian": "Je suis végétarien.",
+        "less_spicy": "Pourriez-vous le faire moins épicé, s'il vous plaît.",
+        "drinking_water": "Avez-vous de l'eau potable ?",
+        "see_menu": "Puis-je voir le menu ?",
+        "takeaway_pack": "Pourriez-vous emballer ceci à emporter, s'il vous plaît."
+      }
+    },
+    "directions": {
+      "label": "Directions",
+      "phrases": {
+        "bus_station": "Où se trouve la gare routière ?",
+        "hotel_distance": "À quelle distance se trouve l'hôtel ?",
+        "show_map": "Pouvez-vous me montrer sur la carte ?",
+        "way_to_beach": "Quelle direction pour aller à la plage ?",
+        "is_safe_night": "Est-ce sûr de marcher ici la nuit ?"
+      }
+    },
+    "transport": {
+      "label": "Taxi & Transport",
+      "phrases": {
+        "turn_on_meter": "Veuillez mettre le compteur en marche, s'il vous plaît.",
+        "cost": "Combien cela va-t-il coûter ?",
+        "take_to_address": "Emmenez-moi à cette adresse.",
+        "drop_near_station": "Pouvez-vous me déposer près de la gare ?",
+        "pay_by_cash": "Je paierai en espèces."
+      }
+    },
+    "hotel": {
+      "label": "Hôtel",
+      "phrases": {
+        "reservation": "J'ai une réservation.",
+        "wifi": "Avez-vous le Wi-Fi ?",
+        "checkout_time": "À quelle heure est le départ ?",
+        "breakfast_included": "Le petit-déjeuner est-il inclus ?",
+        "extra_towel": "Puis-je avoir une serviette supplémentaire ?"
+      }
+    },
+    "emergency": {
+      "label": "Urgence",
+      "phrases": {
+        "need_help": "J'ai besoin d'aide.",
+        "call_police": "Veuillez appeler la police.",
+        "call_ambulance": "Appelez une ambulance.",
+        "lost_bag": "J'ai perdu mon sac.",
+        "not_feeling_well": "Je ne me sens pas bien."
+      }
+    }
+  }
+}

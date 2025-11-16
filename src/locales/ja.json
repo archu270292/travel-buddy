@@ -1,0 +1,56 @@
+{
+  "code": "en",
+  "languageName": "English",
+  "categories": {
+    "food": {
+      "label": "食事とレストラン",
+      "phrases": {
+        "vegetarian": "私はベジタリアンです。",
+        "less_spicy": "辛さを控えめにしてください。",
+        "drinking_water": "飲料水はありますか？",
+        "see_menu": "メニューを見せていただけますか？",
+        "takeaway_pack": "これをテイクアウト用に包んでください。"
+      }
+    },
+    "directions": {
+      "label": "道案内",
+      "phrases": {
+        "bus_station": "バス停はどこですか？",
+        "hotel_distance": "ホテルまでどのくらいの距離ですか？",
+        "show_map": "地図で示していただけますか？",
+        "way_to_beach": "ビーチへはどちらの方向ですか？",
+        "is_safe_night": "夜ここを歩いても安全ですか？"
+      }
+    },
+    "transport": {
+      "label": "タクシーと交通機関",
+      "phrases": {
+        "turn_on_meter": "メーターを付けてください。",
+        "cost": "料金はいくらになりますか？",
+        "take_to_address": "このアドレスまで連れて行ってください。",
+        "drop_near_station": "駅の近くで降ろしていただけますか？",
+        "pay_by_cash": "現金で支払います。"
+      }
+    },
+    "hotel": {
+      "label": "ホテル",
+      "phrases": {
+        "reservation": "予約をしています。",
+        "wifi": "Wi-Fiはありますか？",
+        "checkout_time": "チェックアウトは何時ですか？",
+        "breakfast_included": "朝食は含まれていますか？",
+        "extra_towel": "タオルをもう一枚もらえますか？"
+      }
+    },
+    "emergency": {
+      "label": "緊急",
+      "phrases": {
+        "need_help": "助けが必要です。",
+        "call_police": "警察を呼んでください。",
+        "call_ambulance": "救急車を呼んでください。",
+        "lost_bag": "バッグをなくしました。",
+        "not_feeling_well": "気分が悪いです。"
+      }
+    }
+  }
+}
